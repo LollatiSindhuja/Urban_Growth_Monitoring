@@ -46,7 +46,7 @@ Rasterio: Reading and displaying satellite raster datasets.
 
 GitHub: Source code management and project hosting.
 
-#Project Workflow
+# Project Workflow
 
 Study Area Identification
 
@@ -102,6 +102,6 @@ Historical Analysis: 1990–2026
 
 Future Prediction: 2027–2030
 
-#Project Structure
+# Project Structure
 
 Hyderabad-Urban-Growth/ │ ├── data/ │ ├── rgb/ │ ├── landcover/ │ └── video.mp4 │ ├── app.py ├── requirements.txt └── README.md
